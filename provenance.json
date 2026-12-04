@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-ogc",
   "workflow": "Crawler",
-  "run_id": "47146643956",
+  "run_id": "47431134696",
   "run_attempt": "1",
-  "source_revision": "1d6fc37b25fa604a2ed9af960fc46bb757bfcabe",
+  "source_revision": "898fc6853712ee931998d340558587bf634bf96e",
   "crawler": "bundle exec ruby crawler.rb",
-  "crawled_at": "2026-12-03T16:07:24Z"
+  "crawled_at": "2026-12-04T21:42:53Z"
 }
