@@ -57,8 +57,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "*RETIRED* specifies the information viewpoint for the Critical Infrastructure
-    Collaborative Environment (CICE)."
+  content: "*RETIRED* specifies the information viewpoint for the Critical Infrastructure Collaborative Environment (CICE)."
 ext:
   schema_version: v1.1.2
   doctype:
