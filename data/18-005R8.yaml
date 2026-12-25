@@ -9,11 +9,11 @@ title:
   type: title-intro
 - language: en
   script: Latn
-  content: 'Referencing by coordinates (Including corrigendum 1 and corrigendum	2)'
+  content: "Referencing by coordinates (Including corrigendum 1 and corrigendum\t2)"
   type: title-main
 - language: en
   script: Latn
-  content: 'Topic 2 - Referencing by coordinates (Including corrigendum 1 and corrigendum	2)'
+  content: "Topic 2 - Referencing by coordinates (Including corrigendum 1 and corrigendum\t2)"
   type: main
 source:
 - type: src
