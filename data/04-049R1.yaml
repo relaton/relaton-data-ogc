@@ -69,6 +69,9 @@ abstract:
     interface description language, and UDDI for registering and searching services.\r\n\r\nThis
     change proposal present the required change to the WCS specification to interoperate
     with the industry standards.\r\n"
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

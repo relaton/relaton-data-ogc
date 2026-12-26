@@ -70,6 +70,9 @@ abstract:
     allow clients to create, drop, list and described parameterized query expressions
     that are stored by the server and can be repeatedly invoked using different parameter
     values."
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

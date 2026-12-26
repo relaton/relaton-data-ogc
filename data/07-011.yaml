@@ -63,6 +63,9 @@ abstract:
     are common to all geographic positions within the domain. A coverage domain consists
     of a collection of direct positions in a coordinate space that may be defined
     in terms of up to three spatial dimensions as well as a temporal dimension.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

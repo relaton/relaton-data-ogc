@@ -66,6 +66,9 @@ abstract:
     referencing by coordinates. This discussion paper is posted for comments on the
     contents. Revision of this draft is planned, to improve some details while supporting
     the same abilities.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

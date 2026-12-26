@@ -62,6 +62,9 @@ abstract:
     interaction, friend finder, and geography voice-graphics. These applications are
     enabled by interfaces that implement OpenLS services such as a Directory Service,
     Gateway Service, Geocoder Service, Presentation (Map Portrayal) Service and others.\r\n"
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

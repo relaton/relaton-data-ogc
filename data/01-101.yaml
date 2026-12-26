@@ -58,6 +58,9 @@ abstract:
 - language: en
   script: Latn
   content: Same as ISO 19107, available at http://www.iso.org.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

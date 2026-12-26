@@ -82,6 +82,9 @@ abstract:
     to Earth Observation product description. The metadata model described in this
     document is structured to follow the different types of products (Optical, Radar,
     …) which are not HMA specific.\r\n"
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

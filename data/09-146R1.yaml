@@ -60,6 +60,9 @@ abstract:
 - language: en
   script: Latn
   content: This document specifies the GML coverage structure to be used by OGC standards.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

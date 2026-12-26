@@ -60,6 +60,9 @@ abstract:
     published by the OGC  (such as OGC Standards,   XML  (Extensible Markup Language)
     Document Type Definitions, XML Schemas, Namespaces, Stylesheets, and other documents).
     \ The formal Namespace  identifier (NID) is ogc.\r\n   "
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

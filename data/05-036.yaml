@@ -58,6 +58,9 @@ abstract:
     a Service-based Geo Data Infrastructure. It is the\r\nintension of the author
     to motivate the requirement for such an access control, give a problem statement,\r\ndiscuss
     an alternative approach and describe the solution, based on GeoXACML."
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

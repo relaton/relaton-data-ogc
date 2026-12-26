@@ -58,6 +58,9 @@ abstract:
     2.1.2 and does not modify that implementation specification. The current OpenGIS
     Implementation Specification that this document provides revision notes for is
     02-069. '
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

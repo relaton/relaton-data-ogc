@@ -63,6 +63,9 @@ abstract:
     can be supported by many data providers (satellite operators, data distributors...),
     most of whom have existing (and relatively complex) facilities for the management
     of these data.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

@@ -66,6 +66,9 @@ abstract:
 - language: en
   script: Latn
   content: Topic 9 has been combined into AS Topic 11
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

@@ -71,6 +71,9 @@ abstract:
     multi-dimensional, distributed geospatial data. Interoperability between OGC DGGS
     implementations is anticipated through implementation standards, and extension
     interface encodings of OGC Web Services.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

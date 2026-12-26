@@ -65,6 +65,9 @@ abstract:
     are produced. These scene graphs will be rendered by the client and can interactively
     be explored by the user. The W3DS merges different types (layers) of 3D data in
     one scene graph. '
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

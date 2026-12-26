@@ -66,6 +66,9 @@ abstract:
   content: 'This document describes use cases that demand a combination of geospatial
     and non-geospatial data sources and techniques. It underpins the collaborative
     work of the Spatial Data on the Web Working Groups operated by both W3C and OGC. '
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

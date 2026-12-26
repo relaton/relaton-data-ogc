@@ -80,6 +80,9 @@ abstract:
     Platform, Whole Tale) (Terradue).\r\nTestbed 18 participants identified considerations
     and limitations for reproducible workflows and recommendations for future work
     to identify the benefits of reproducible science for healthcare use cases."
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

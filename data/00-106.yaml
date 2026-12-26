@@ -67,6 +67,9 @@ abstract:
     version of AS Topic 6, document 00-106. Need to be updated to include Roswell
     Change Proposal (01-011), which includes 19123 and retains material from Topic
     6, v6.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

@@ -65,6 +65,9 @@ abstract:
     and retrieving sensor data. Whether from in-situ sensors (e.g., water monitoring)
     or dynamic sensors (e.g., satellite imaging), measurements made from sensor systems
     contribute most of the geospatial data by volume used in geospatial systems today.  '
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

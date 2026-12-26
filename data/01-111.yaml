@@ -64,6 +64,9 @@ abstract:
     the old AS Topic 9, document 99-109r1. FGDC in conjunction with ANSI INCITS L1
     are planning the migration of the FGDC Content Standard for Geospatial Metadata
     to be a profile of ISO 19115
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

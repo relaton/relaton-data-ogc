@@ -72,6 +72,9 @@ abstract:
     semantic relationships of components, thus enabling sensor fusion.\r\n\r\nThis
     is one of the OGC Sensor Web Enablement (SWE) [http://www.opengeospatial.org/ogc/markets-technologies/swe]
     suite of standards.\r\n"
+status:
+  stage:
+    content: retired
 ext:
   schema_version: v1.1.2
   doctype:

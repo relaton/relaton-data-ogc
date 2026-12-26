@@ -56,6 +56,9 @@ abstract:
 - language: en
   script: Latn
   content: This document describes a framework and encoding for measurements and observations.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

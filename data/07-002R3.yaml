@@ -69,6 +69,9 @@ abstract:
     framework for systems that deal in technical measurements in science and engineering.
     This is one of the OGC Sensor Web Enablement (SWE) [http://www.opengeospatial.org/ogc/markets-technologies/swe]
     suite of standards. '
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

@@ -58,6 +58,9 @@ abstract:
 - language: en
   script: Latn
   content: Domain Model for telecommunications Networks
+status:
+  stage:
+    content: retired
 ext:
   schema_version: v1.1.2
   doctype:

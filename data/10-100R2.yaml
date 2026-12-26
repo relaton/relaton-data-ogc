@@ -74,6 +74,9 @@ abstract:
     MultiCurve, MultiSurface, and MultiGeometry. The detailed abstract model for OGC
     features and geometry can be found in the OGC Abstract Specification, Topic Volume
     1: Features (which is equivalent to ISO 19107).'
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

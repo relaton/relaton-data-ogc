@@ -61,6 +61,9 @@ abstract:
     such as ecologists and civil engineers to efficiently manage the semantics (or
     feature schema mismatches) of their own geodata collections and get maximum benefit
     from each other's geodata collections, despite semantic differences.
+status:
+  stage:
+    content: retired
 ext:
   schema_version: v1.1.2
   doctype:

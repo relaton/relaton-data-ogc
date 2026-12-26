@@ -102,6 +102,9 @@ abstract:
     state of three of the most prominent built environment standards – CityGML, IFC
     and LandInfra – and describe some of the problems that hinder their integration;
     finally, we propose actions points for overcoming these problems.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

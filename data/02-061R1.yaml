@@ -63,6 +63,9 @@ abstract:
   script: Latn
   content: This document specifies the transformations of geo-spatial coordinates
     from one Coordinate Reference System (CRS) into another by means of a Web Service
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

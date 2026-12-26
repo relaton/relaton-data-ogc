@@ -54,6 +54,9 @@ abstract:
 - language: en
   script: Latn
   content: A service providing active (push-based) access to sensor data.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

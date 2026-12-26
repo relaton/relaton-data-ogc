@@ -63,6 +63,9 @@ abstract:
   script: Latn
   content: Provides web access to an authority for place names. Returns their associated
     feature representations
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

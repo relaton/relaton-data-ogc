@@ -57,6 +57,9 @@ abstract:
   content: "*RETIRED* The focus of collaboration services discussed in this white
     paper is on applications that directly support user interaction and on the applications
     that monitor, manage and control these interactive services."
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

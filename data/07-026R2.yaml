@@ -73,6 +73,9 @@ abstract:
     is not designed to be a rights expression language and is therefore not an extension
     of the OGC GeoDRM Reference Model (Topic 18 in the OpenGIS® Abstract Specification
     [http://www.opengeospatial.org/standards/as]). '
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

@@ -57,6 +57,9 @@ abstract:
   script: Latn
   content: "*RETIRED* This is a GML application profile known as Level 0 - also known
     as Simple GML."
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

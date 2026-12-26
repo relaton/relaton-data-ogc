@@ -62,6 +62,9 @@ abstract:
     of many users of geospatial and graphic information. These APIs support the rendering
     of geospatial datasets, provide fine-grained symbolization of geometries, and
     support dynamic, event and user driven animation of geo-registered graphics.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

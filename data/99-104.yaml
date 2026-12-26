@@ -60,6 +60,9 @@ abstract:
   content: This Topic Volume provides essential and abstract models for technology
     that is used widely across the GIS landscape. Its first heavy use is expected
     to occur in support of Coverage specifications (see Topic 6, The Coverage Type).
+status:
+  stage:
+    content: retired
 ext:
   schema_version: v1.1.2
   doctype:

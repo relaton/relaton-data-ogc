@@ -58,6 +58,9 @@ abstract:
     OGC 04-040). Having in mind their identical purpose, the system described in this
     document will also be referred to as SMS.\r\nThe SMS manages styles and symbols
     and defines their use in the process of producing maps from source GML data.\r\n"
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

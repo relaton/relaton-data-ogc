@@ -59,6 +59,9 @@ abstract:
     (GML) version 3.1.1 for describing Earth Observation products (EO products) within
     the HMA (Heterogeneous EO Missions Accessibility) Application Profile for the
     OGC
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

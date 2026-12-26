@@ -60,6 +60,9 @@ abstract:
     [http://www.opengeospatial.org/ogc/glossary/c].  The term grid coverages typically
     refers to content such as satellite images, digital aerial photos, digital elevation
     data, and other phenomena represented by values at each measurement point. '
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

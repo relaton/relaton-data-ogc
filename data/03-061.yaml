@@ -57,6 +57,9 @@ abstract:
   script: Latn
   content: "*RETIRED* specifies the Enterprise viewpoint for the Critical Infrastructure
     Collaborative Environment (CICE)."
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

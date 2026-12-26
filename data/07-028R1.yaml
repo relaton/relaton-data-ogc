@@ -59,6 +59,9 @@ abstract:
     application schema development based on the U.S. National System for Geospatial-Intelligence
     (NSG) GEOINT Structure Implementation Profile (GSIP) as developed in conjuction
     with the Open Geospatial Consortium Interoperability Program initiative OWS-4.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

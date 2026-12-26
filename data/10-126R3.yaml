@@ -74,6 +74,9 @@ abstract:
     use for further analysis. Existing systems should be able to use this model as
     a conceptual 'bridge' between existing schema or systems, allowing consistency
     of the data to maintained.\r\n"
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

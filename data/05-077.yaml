@@ -55,6 +55,9 @@ abstract:
   script: Latn
   content: This Specification defines Symbology Encoding, an XML language for styling
     information that can be applied to digital Feature and Coverage data.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

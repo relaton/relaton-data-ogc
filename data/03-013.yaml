@@ -57,6 +57,9 @@ abstract:
     include styles, symbols and images. To satisfy this requirement, a repository
     interface is required. The intent of the Web Object Service interface is to provide
     a means to define this interface.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

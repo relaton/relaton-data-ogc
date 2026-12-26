@@ -61,6 +61,9 @@ abstract:
     that is already used widely (but not interoperably) across the GIS landscape.
     This technology properly depends on the more general technology that supports
     Coverages.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

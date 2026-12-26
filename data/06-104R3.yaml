@@ -76,6 +76,9 @@ abstract:
     Features Interface Standards for OLE/COM and CORBA are no longer current and are
     not provided here.) \r\n\r\nThe corresponding standard for the Web is the OpenGIS®
     Web Feature Service Interface Standard http://www.opengeospatial.org/standards/wfs.\r\n"
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

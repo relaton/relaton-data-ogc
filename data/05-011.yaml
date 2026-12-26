@@ -67,6 +67,9 @@ abstract:
     a specified coordinate reference system. Coordinates are often used in datasets
     in which all coordinates belong to the same coordinate reference system. This
     paper specifies XML encoding of data defining some coordinate reference systems.\r\n"
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

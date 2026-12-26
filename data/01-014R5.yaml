@@ -57,6 +57,9 @@ abstract:
   script: Latn
   content: A data model for coordinate reference systems to provide a common framework
     across all OGC specifications.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

@@ -69,6 +69,9 @@ abstract:
     and a substantially revised\r\nCapabilities schema; new schemas and syntax for
     operation requests (GetCoverage,\r\nDescribeCoverage); and integration with GML
     3.1. The changes in WCS 1.1.1c1 from WCS\r\n1.1.0 are summarized in [OGC 07-066r2]."
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

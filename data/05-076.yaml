@@ -57,6 +57,9 @@ abstract:
     coverages that represent values or properties of geographic locations, rather
     than WMS generated maps (pictures).\r\n\r\nThe original document is available
     at: https://docs.ogc.org/is/03-065r6/03-065r6.pdf"
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

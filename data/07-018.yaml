@@ -55,6 +55,9 @@ abstract:
   script: Latn
   content: This Discussion Paper explains how a Sensor Planning Service is organised
     and implemented for the Earth Observation domain.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

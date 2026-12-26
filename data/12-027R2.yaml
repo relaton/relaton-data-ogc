@@ -63,6 +63,9 @@ abstract:
     and discussions at the 2011 OGC TC meeting in Brussels, Belgium. This DP partially
     replaces and advances the document OWS-8 Aviation: Guidance for Retrieving AIXM
     5.1 data via an OGC WFS 2.0 [4].'
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

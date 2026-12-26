@@ -12,7 +12,7 @@
     "prune_refused": 0,
     "collisions": 0,
     "sources_fetched": 1,
-    "files_written": 0
+    "files_written": 187
   },
   "timings": {},
   "upstream_errors": {},
@@ -23,14 +23,14 @@
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-25T19:29:38+00:00",
-  "finished_at": "2026-12-25T19:29:46+00:00",
-  "duration_seconds": 8.577,
+  "started_at": "2026-12-26T18:30:25+00:00",
+  "finished_at": "2026-12-26T18:30:35+00:00",
+  "duration_seconds": 10.159,
   "version": 1,
   "dataset": "ogc",
   "repository": "relaton/relaton-data-ogc",
-  "run_id": "51836540400",
-  "source_revision": "9c3b591a59bab971d72036016b3f7c4002dead00",
+  "run_id": "51990024157",
+  "source_revision": "d95d0758da6722c5f34ddaf40b388982c89d1f47",
   "options": {
     "output": ".",
     "limit": null,

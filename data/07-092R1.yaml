@@ -60,6 +60,9 @@ abstract:
     the formats used by these URNs, plus a set of specific URNs for specific definitions.
     These definitions should be used wherever applicable by implementations of various
     OGC Implementation Specifications, including GML, WMS, WFS, and WCS. '
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

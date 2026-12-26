@@ -57,6 +57,9 @@ abstract:
     (RM-OA). It contains a specification framework for the design of ORCHESTRA-compliant
     service networks and provides a platform-neutral specification of its information
     and service viewpoints.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

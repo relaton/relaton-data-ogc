@@ -57,6 +57,9 @@ abstract:
   script: Latn
   content: This document describes the Data Model of Earth Observation Products for
     the OGC
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

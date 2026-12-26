@@ -58,6 +58,9 @@ abstract:
   content: This document describes the architecture implemented by Open Geospatial
     Consortium’s (OGC) Sensor Web Enablement Initiative (SWE). In contrast to other
     OGC SWE stan-dards, this document is not an implementation standard.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

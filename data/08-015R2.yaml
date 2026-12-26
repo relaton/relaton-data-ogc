@@ -61,6 +61,9 @@ abstract:
   script: Latn
   content: This document is consistent with the second edition (2007) of ISO 19111,
     Geographic Information - Spatial referencing by coordinates  [ISO 19111:2007]
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

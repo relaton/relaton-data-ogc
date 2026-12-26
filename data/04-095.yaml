@@ -64,6 +64,9 @@ abstract:
     [http://www.opengeospatial.org/standards/wfs], the Catalogue Service [http://www.opengeospatial.org/standards/cat]
     and the Styled Layer Descriptor Standard [http://www.opengeospatial.org/standards/sld].
     \r\n"
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

@@ -61,6 +61,9 @@ abstract:
     although other methods could be used. Such triangulation adjusts the parameter
     values of the image georeferencing coordinate transformations using a least-squares
     fitting process to measured image positions with known error statistics.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

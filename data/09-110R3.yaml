@@ -66,6 +66,9 @@ abstract:
     to the core to obtain a complete implementation. This document indicates which
     extensions, at a minimum, need to be considered in addition to this core to allow
     for a complete WCS implementation.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

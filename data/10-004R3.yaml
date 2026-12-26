@@ -72,6 +72,9 @@ abstract:
     \r\nThis International Standard concerns only externally visible interfaces and
     places no restriction on the underlying implementations other than what is needed
     to satisfy the interface specifications in the actual situation. \r\n"
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

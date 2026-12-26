@@ -54,6 +54,9 @@ abstract:
 - language: en
   script: Latn
   content: An authority for place names. Returns their associated geometries
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

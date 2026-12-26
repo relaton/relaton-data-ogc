@@ -56,6 +56,9 @@ abstract:
   content: The ORM describes a framework for the ongoing work of the Open Geospatial
     Consortium and our specifications and implementing interoperable solutions and
     applications for geospatial services, data, and applications.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

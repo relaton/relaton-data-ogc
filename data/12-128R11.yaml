@@ -67,6 +67,9 @@ abstract:
     across all enterprise and personal computing environments, and are particularly
     useful on mobile devices like cell phones and tablets in communications environments
     with limited connectivity and bandwidth.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

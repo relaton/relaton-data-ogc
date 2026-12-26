@@ -70,6 +70,9 @@ abstract:
     using ISO 19103 Conceptual Schema Language and ISO 19109 General Feature Model.
     It is factored into relatively simple components that can be reviewed, tested
     and extended independently.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

@@ -57,6 +57,9 @@ abstract:
   script: Latn
   content: 'The Basic Services Model is an implementation of the ISO TC211 services
     architecture as found in ISO 19119 Geographic Information '
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

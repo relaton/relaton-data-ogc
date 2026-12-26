@@ -69,6 +69,9 @@ abstract:
     which applies styles to digital features to produce a map image. The styles applied
     are identified or specified by the client, and are applied to digital feature
     data retrieved from a Web Feature Service (WFS) identified by the client. '
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

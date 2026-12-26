@@ -62,6 +62,9 @@ abstract:
     Specification must specify the additional aspects of that interface, including
     specifying all additional parameters and data structures needed in all operation
     requests and responses.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

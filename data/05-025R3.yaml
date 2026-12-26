@@ -66,6 +66,9 @@ abstract:
     2.0 specification; it qualifies as a Class 2 profile under the terms of ISO 19106
     since it includes extensions permitted within the context of the base specifications,
     some of which are not part of the ISO 19100 series of geomatics standards.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

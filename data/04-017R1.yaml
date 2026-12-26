@@ -64,6 +64,9 @@ abstract:
     in a wide variety of application domains. This application profile is based on
     the CSW schemas for web-based catalogues and it complies with the requirements
     of clause 11 in OGC 04-021.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

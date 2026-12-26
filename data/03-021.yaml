@@ -55,6 +55,9 @@ abstract:
   script: Latn
   content: Provides an overview of the requirements, architecture, and design of Integrated
     Clients developed during the OGC Open Web Services
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

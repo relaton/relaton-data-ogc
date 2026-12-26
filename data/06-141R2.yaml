@@ -62,6 +62,9 @@ abstract:
     agree to a coherent set of interfaces for ordering of EO products to support access
     to data from heterogeneous systems dealing with derived data products from satellite
     based measurements of the earth''s surface and environment. '
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

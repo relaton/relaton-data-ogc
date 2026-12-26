@@ -60,6 +60,9 @@ abstract:
     Service (WCS) Implementation Specification: coverages are defined as digital geo-spatial
     information representing space-varying phenomena, currently constrained to equally
     spaced grids.'
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

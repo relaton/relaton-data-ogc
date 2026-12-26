@@ -53,6 +53,9 @@ script:
 abstract:
 - language: en
   script: Latn
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

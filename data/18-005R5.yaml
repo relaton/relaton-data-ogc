@@ -64,6 +64,9 @@ abstract:
   content: This document is identical in normative content with the latest edition
     (2019) of ISO 19111, Geographic Information - Spatial referencing by coordinates
     [ISO 19111:2019].
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

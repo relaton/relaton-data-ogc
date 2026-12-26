@@ -78,6 +78,9 @@ abstract:
     majority of use cases that occur in practice. At the same time, the profile is
     designed in such a way that all SOS implementations that conform to this profile
     are also compliant to the according OGC specifications."
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

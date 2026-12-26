@@ -59,6 +59,9 @@ abstract:
   script: Latn
   content: Provides essential and abstract models for GIS technology that is widely
     used.
+status:
+  stage:
+    content: retired
 ext:
   schema_version: v1.1.2
   doctype:

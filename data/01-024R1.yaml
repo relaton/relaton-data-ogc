@@ -59,6 +59,9 @@ abstract:
     search, maintain and access information about OGC Web resources. The OGC Service
     Registry provides the methods for managing a repository; a Registry Client is
     an application used to access the Registry.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

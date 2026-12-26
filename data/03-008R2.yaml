@@ -66,6 +66,9 @@ abstract:
     fulfil the needs of services supporting the use of sensors, like Sensor Planning
     Service. Future work activities should include the adaptation of the message schema
     to the needs of other services.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

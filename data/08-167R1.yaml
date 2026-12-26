@@ -59,6 +59,9 @@ abstract:
     the task of attaching meaningful descriptions to the service and the served geospatial
     data or processes. In this discussion paper we try to extend the expressiveness
     of such annotations by including more sophisticated (semantic) descriptions.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

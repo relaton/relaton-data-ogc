@@ -56,6 +56,9 @@ abstract:
   content: This document establishes Compliance Test Language, an XML grammar for
     documenting and scripting suites of tests for verifying that an implementation
     of a specification complies with the specification.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

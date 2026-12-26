@@ -56,6 +56,9 @@ abstract:
 - language: en
   script: Latn
   content: Create, store, and use state information from a WMS based client application
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

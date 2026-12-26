@@ -56,6 +56,9 @@ abstract:
   content: The Simple Feature Specification application programming interfaces (APIs)
     provide for publishing, storage, access, and simple operations on Simple Features
     (point, line, polygon, multi-point, etc).
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

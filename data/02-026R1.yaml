@@ -57,6 +57,9 @@ abstract:
   script: Latn
   content: The Sensor Model Language work proposes an XML schema for describing the
     geometric, dynamic, and observational characteristics of sensor types and instances.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

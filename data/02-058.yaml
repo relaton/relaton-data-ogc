@@ -55,6 +55,9 @@ abstract:
   script: Latn
   content: The purpose of the Web Feature Server Interface Specification (WFS) is
     to describe data manipulation operations on OpenGIS
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

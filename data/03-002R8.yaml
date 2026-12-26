@@ -58,6 +58,9 @@ abstract:
   content: This document specifies a binary encoding format for the efficient representation
     of XML data, especially scientific data that is characterized by arrays of numbers.
     This encoding format is applicable to any application that uses XML format.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

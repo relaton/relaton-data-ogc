@@ -64,6 +64,9 @@ abstract:
     be supported by all conforming services. The package includes extension elements
     of general utility that may be used to characterize a wide variety of geographic
     information resources, with a focus on service-oriented metadata management.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

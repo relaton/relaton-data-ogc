@@ -58,6 +58,9 @@ abstract:
   content: "*RETIRED* Geocoding is the process of linking words, terms and codes found
     in a text string to their applicable geospatial features, with known locations.
     (Locations are defined as geometry; usually points with x, y coordinates.)"
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

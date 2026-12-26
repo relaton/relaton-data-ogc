@@ -57,6 +57,9 @@ abstract:
     using Web Coverage Service.**\r\n\r\n This specification was designed to promote
     interoperability between software implementations by data vendors and software
     vendors providing grid analysis and processing capabilities."
+status:
+  stage:
+    content: retired
 ext:
   schema_version: v1.1.2
   doctype:

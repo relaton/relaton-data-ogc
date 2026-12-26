@@ -61,6 +61,9 @@ abstract:
     the future?\r\n\r\nThis paper responds to those questions by defining and describing
     ESM, discussing what is being done today, and what the group sees for the future
     of ESM?"
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

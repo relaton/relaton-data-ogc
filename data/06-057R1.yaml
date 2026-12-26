@@ -65,6 +65,9 @@ abstract:
     exchange of virtual 3D city models. It is an application schema for the Geography
     Markup Language 3 (GML3), the extendible international standard for spatial data
     exchange issued by the Open Geospatial Consortium (OGC) and the ISO TC211.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

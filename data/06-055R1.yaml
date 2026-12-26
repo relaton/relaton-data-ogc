@@ -60,6 +60,9 @@ abstract:
     metadata schema is used by the separately specified Image Geopositioning Service
     (IGS) interface that adjusts the georeferencing coordinate transformations of
     images.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

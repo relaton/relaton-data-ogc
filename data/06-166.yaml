@@ -56,6 +56,9 @@ abstract:
   content: " This document describes a URN (Uniform Resource Name) namespace that
     is engineered by the Open Geospatial Consortium (OGC) for naming persistent resources
     published by the OGC.  The formal Namespace  identifier (NID) is ogc.\r\n"
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

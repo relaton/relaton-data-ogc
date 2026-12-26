@@ -56,6 +56,9 @@ abstract:
   content: "*RETIRED* The Location Organizer Folder (LOF) is a GML document that provides
     a structure for organizing the information related to a particular event or events
     of interest."
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

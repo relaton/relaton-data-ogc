@@ -61,6 +61,9 @@ abstract:
     by the separate specification of Application Schemas. This document is a Recommendation
     Paper because the specified encoding is more general than an OpenGIS Implementation
     Specification and more specific than the OpenGIS Abstract Specification.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

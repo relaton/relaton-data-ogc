@@ -59,6 +59,9 @@ abstract:
     can be available locally, or delivered across a network using data exchange standards
     such as Geography Markup Language (GML) or Geolinked Data Access Service (GDAS).
     \ \r\n "
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

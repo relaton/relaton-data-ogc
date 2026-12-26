@@ -60,6 +60,9 @@ abstract:
     can be found to support almost any operational need. The problem, however, is
     finding the appropriate resources when they are needed. Discovery services address
     this problem."
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

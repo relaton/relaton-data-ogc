@@ -73,6 +73,9 @@ abstract:
     coverages in one CRS and outputs the same features in a different CRS. The service
     inputs include identifications of the input and output CRSs, and optionally the
     coordinate transformation between these CRSs.\r\n"
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

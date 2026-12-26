@@ -62,6 +62,9 @@ abstract:
   script: Latn
   content: This document specifies how Web Coverage Service (WCS) clients and servers
     can communicate over the Internet using HTTP GET with key/value pair (KVP) encoding.
+status:
+  stage:
+    content: draft
 ext:
   schema_version: v1.1.2
   doctype:

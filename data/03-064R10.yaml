@@ -62,6 +62,9 @@ abstract:
     both an abstract object standard (in UML) and a programming-language-specific
     profile (in Java). The language-specific bindings serve as an open Application
     Program Interface (API)."
+status:
+  stage:
+    content: retired
 ext:
   schema_version: v1.1.2
   doctype:
