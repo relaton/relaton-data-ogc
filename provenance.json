@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-ogc",
   "workflow": "Crawler",
-  "run_id": "52409194945",
+  "run_id": "52612425978",
   "run_attempt": "1",
-  "source_revision": "ae96042450cc23f57fe97b34aedaaa5c957cd2db",
+  "source_revision": "503a99409500cb433f7e69e05c1ec16d588cbb51",
   "crawler": "bundle exec relaton-fetch ogc",
-  "crawled_at": "2026-12-28T23:34:08Z"
+  "crawled_at": "2026-12-29T20:59:45Z"
 }
